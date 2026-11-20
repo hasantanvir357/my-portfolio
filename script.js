@@ -262,6 +262,31 @@
   const PROJECTS = [
     {
       id: 1,
+      title: 'PizzaHub',
+      subtitle: 'FULL-STACK PIZZA ORDERING & DELIVERY PLATFORM',
+      image: './images/pizzahub.png',
+      monogram: 'PH',
+      alt: 'PizzaHub pizza ordering and delivery platform screenshot',
+      tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Express.js', 'MongoDB', 'BetterAuth', 'JWT', 'Stripe'],
+      description:
+        'Full-stack multi-role food ordering platform supporting Customer, Vendor, and Admin dashboards with Stripe subscriptions, Google OAuth, and real-time order tracking.',
+      highlights: [
+        'Dedicated Customer, Vendor, and Admin dashboards with role-based access and workflows for ordering, menu management, and platform oversight',
+        'Stripe Checkout and Webhooks powering secure payments and subscription handling with reliable server-side verification',
+        'Menu discovery with search, sorting, and filters, plus a wishlist for saving favorite items',
+        'Dark/light mode support, Google OAuth and BetterAuth-based authentication, and JWT-secured APIs with real-time order tracking updates'
+      ],
+      challenges:
+        'Coordinating multi-role permissions, secure payment flows with Stripe webhooks, and real-time order status updates across separate client and server applications.',
+      future:
+        'Adding delivery partner tracking, richer analytics for vendors/admins, and push notifications for order status changes.',
+      live: 'https://pizzahub-client-delta.vercel.app/',
+      repo: 'https://github.com/hasantanvir357/pizzahub-client',
+      repoLabel: 'Client GitHub',
+      server: 'https://github.com/hasantanvir357/pizzahub-server'
+    },
+    {
+      id: 2,
       title: 'ServeTogether',
       subtitle: 'Volunteer & Social Service Platform',
       image: './images/project-1.png',
@@ -286,7 +311,7 @@
       server: 'https://github.com/hasantanvir357/serve-together-server'
     },
     {
-      id: 2,
+      id: 3,
       title: 'BazarDor',
       subtitle: 'Market Price Tracking App',
       image: './images/project-2.png',
@@ -309,7 +334,7 @@
       repoLabel: 'GitHub'
     },
     {
-      id: 3,
+      id: 4,
       title: 'Assignment 6 Web Application',
       subtitle: 'Modern Full-Stack Web App',
       image: './images/project-3.png',
@@ -330,29 +355,6 @@
         'Adding richer filtering, improved error states and further performance optimizations.',
       live: 'https://assignment-6-delta-eight.vercel.app/',
       repo: 'https://github.com/hasantanvir357/assignment-6',
-      repoLabel: 'GitHub'
-    },
-    {
-      id: 4,
-      title: 'Dev Stack Builder / Interactive Web App',
-      subtitle: 'Product Showcase & Cart',
-      image: './images/project-4.png',
-      monogram: 'DS',
-      alt: 'Interactive product showcase and cart web application screenshot',
-      tech: ['React 19', 'TypeScript', 'Tailwind CSS', 'Vite', 'Netlify'],
-      description:
-        'Interactive product showcase and cart web application with dynamic filtering and state management.',
-      highlights: [
-        'Product catalogue rendered from typed data with category and price sorting controls',
-        'Dynamic filtering paired with real-time cart math (quantities, subtotals and grand total)',
-        'Cart state persisted to localStorage so it survives refreshes and browser restarts',
-        'Blazing-fast Vite build with strict TypeScript and a fully responsive Tailwind layout'
-      ],
-      challenges:
-        'Persisting cart state across browser sessions and optimizing quantity calculations to avoid extra re-renders.',
-      future: 'Adding live payment gateway integration and user review options.',
-      live: 'https://creative-taiyaki-fba2bf.netlify.app/',
-      repo: 'https://github.com/hasantanvir357/fifth-assignment',
       repoLabel: 'GitHub'
     }
   ];
