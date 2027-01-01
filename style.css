@@ -59,6 +59,17 @@ body {
   color: var(--c-text);
 }
 
+/* Consistent keyboard focus ring across every interactive element */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.65);
+  outline-offset: 3px;
+  border-radius: 0.35rem;
+}
+
 img {
   max-width: 100%;
 }
@@ -417,6 +428,30 @@ img {
   z-index: 1;
 }
 
+/* Soft ring + slow float around the hero portrait */
+.hero-photo {
+  box-shadow:
+    0 0 0 6px rgba(255, 255, 255, 0.04),
+    0 0 44px rgba(255, 255, 255, 0.1);
+  animation: hero-float 6s ease-in-out infinite;
+}
+
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo {
+    animation: none;
+  }
+}
+
 /* Accessibility skip link — visible only on keyboard focus */
 .skip-link {
   position: fixed;
@@ -512,6 +547,17 @@ img {
   color: var(--c-text);
   letter-spacing: -0.02em;
   text-transform: uppercase;
+}
+
+/* Thin accent rule beneath every section title */
+.section-title::after {
+  content: '';
+  display: block;
+  width: 2.5rem;
+  height: 2px;
+  margin: 0.85rem auto 0;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.15));
 }
 
 .section-sub {
