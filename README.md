@@ -7,7 +7,7 @@ A modern, highly responsive, and performance-optimized single-page personal port
 ## 🌟 Live Demo & Preview
 
 * **Live Portfolio URL:** [https://my-portfolio-jade-beta-35.vercel.app/](https://my-portfolio-jade-beta-35.vercel.app/)
-* **Developer Resume:** Available for direct single-click download via the Hero Section button (`./assets/resume.pdf`).
+* **Developer Resume:** Hosted on Google Drive and opened from the header, hero, and footer **View Resume** buttons.
 
 ---
 
@@ -44,10 +44,11 @@ A modern, highly responsive, and performance-optimized single-page personal port
 * Highlighted self-directed technical learning track focusing on modern JavaScript frameworks and design systems.
 
 ### 5. 📂 Featured Projects Showcase
-* Comprehensive cards showcasing three production-grade web applications:
-  * **BazarDor (বাজার দর):** Market Price Tracker with Better Auth & MongoDB.
-  * **Product Cart Showcase:** Dynamic E-Commerce cart using React 19 & TypeScript.
-  * **Fitness & Workout Planner:** Interactive exercise manager built with Next.js & DaisyUI.
+* Comprehensive cards showcasing four production-grade web applications:
+  * **GreenBasket:** Branch-based full-stack online grocery store with role-based dashboards.
+  * **PizzaHub:** Multi-role pizza ordering & delivery platform with Stripe subscriptions.
+  * **ServeTogether:** Volunteer & social service event management platform.
+  * **BazarDor (বাজার দর):** Market price tracker with BetterAuth & MongoDB.
 * **Dynamic Details Modal:** Single-click pop-up displaying deep-dive insights including key features, technical stack, development challenges, live links, and GitHub repositories.
 
 ### 6. 📬 Contact & Communication Setup
@@ -61,14 +62,15 @@ A modern, highly responsive, and performance-optimized single-page personal port
 
 ```text
 My-Portfolio/
-├── assets/
-│   ├── images/
-│   │   └── profile.png          # Professional avatar image
-│   └── resume.pdf               # Downloadable PDF Resume
-├── project-1/                   # Project screenshots & assets
-├── project-2/
-├── project-3/
-├── index.html                   # Main single-page application structure
+├── assets/                       # Local resume PDF (backup copy)
+├── images/
+│   ├── profile.png               # Professional avatar image
+│   ├── GreenBasket.png           # GreenBasket project screenshot
+│   ├── pizzahub.png              # PizzaHub project screenshot
+│   ├── Serve Together.png        # ServeTogether project screenshot
+│   ├── project-2.png             # BazarDor project screenshot
+│   └── favicon.svg               # Site favicon
+├── index.html                    # Main single-page application structure
 ├── style.css                    # Custom CSS styles, variables & keyframe animations
 ├── script.js                     # Modal handlers, smooth scroll & UI logic
 └── README.md                    # Project documentation

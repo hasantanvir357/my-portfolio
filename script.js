@@ -235,8 +235,9 @@
 
   /* ------------------------------------------------------------------------
      8. Resume link safety check
-     Opens ./assets/Tanvir Hasan - Resume.pdf in a new tab; if it is missing
-     on a hosted build we warn the user instead of landing on a broken 404 tab.
+     The resume is hosted externally (Google Drive), so external links open
+     directly. Local PDF links are HEAD-checked first so a missing file shows
+     a friendly toast instead of a broken 404 tab.
      ------------------------------------------------------------------------ */
   $$('[data-resume]').forEach((link) => {
     link.addEventListener('click', async (event) => {
@@ -253,7 +254,7 @@
         // fetch is blocked on the file:// protocol — allow the default action there.
         if (window.location.protocol !== 'file:') {
           event.preventDefault();
-          showToast('Resume file not found. Please add it at assets/Tanvir Hasan - Resume.pdf.', 'error');
+          showToast('Resume file not found. Please add it under /assets.', 'error');
         }
       }
     });
