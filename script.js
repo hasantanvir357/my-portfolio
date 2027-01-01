@@ -243,6 +243,9 @@
       const href = link.getAttribute('href');
       if (!href || href.startsWith('mailto:')) return;
 
+      // External links (e.g. Google Drive) can't be HEAD-checked cross-origin.
+      if (/^https?:\/\//i.test(href)) return;
+
       try {
         const response = await fetch(href, { method: 'HEAD' });
         if (!response.ok) throw new Error('missing');
@@ -262,6 +265,31 @@
   const PROJECTS = [
     {
       id: 1,
+      title: 'GreenBasket',
+      subtitle: 'FULL-STACK ONLINE GROCERY STORE',
+      image: './images/GreenBasket.png',
+      monogram: 'GB',
+      alt: 'GreenBasket online grocery store screenshot',
+      tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Google OAuth', 'JWT'],
+      description:
+        'Branch-based online grocery store with role-based dashboards for Customer, Store Manager and Admin — covering cart management, order placement, cancellations and secure Google sign-in.',
+      highlights: [
+        'Branch-based shopping that surfaces fresh groceries tailored to the selected store branch',
+        'Unified Google Sign-In and Email/Password authentication with protected routes and clean session logout',
+        'Dedicated Customer, Store Manager and Admin experiences with role-based dashboards',
+        'Full cart and order management: add/remove items, place orders, view history and cancel with a reason'
+      ],
+      challenges:
+        'Keeping a single authentication flow consistent across Google OAuth and email/password while enforcing role-based access between two separate client and server applications.',
+      future:
+        'Adding real-time stock updates, order tracking notifications, promotional campaigns and a delivery scheduling flow.',
+      live: 'https://greenbasket-client-three.vercel.app/',
+      repo: 'https://github.com/hasantanvir357/greenbasket-client',
+      repoLabel: 'Client GitHub',
+      server: 'https://github.com/hasantanvir357/greenbasket-server'
+    },
+    {
+      id: 2,
       title: 'PizzaHub',
       subtitle: 'FULL-STACK PIZZA ORDERING & DELIVERY PLATFORM',
       image: './images/pizzahub.png',
@@ -286,10 +314,10 @@
       server: 'https://github.com/hasantanvir357/pizzahub-server'
     },
     {
-      id: 2,
+      id: 3,
       title: 'ServeTogether',
       subtitle: 'Volunteer & Social Service Platform',
-      image: './images/project-1.png',
+      image: './images/Serve Together.png',
       monogram: 'ST',
       alt: 'ServeTogether volunteer and social service platform preview',
       tech: ['Next.js 15', 'BetterAuth', 'Tailwind CSS', 'Express.js', 'MongoDB', 'JWT'],
@@ -311,7 +339,7 @@
       server: 'https://github.com/hasantanvir357/serve-together-server'
     },
     {
-      id: 3,
+      id: 4,
       title: 'BazarDor',
       subtitle: 'Market Price Tracking App',
       image: './images/project-2.png',
@@ -331,30 +359,6 @@
         'Implementing real-time price trend graphs and vendor comparison models.',
       live: 'https://bazardorapp.netlify.app/',
       repo: 'https://github.com/hasantanvir357/seventh-assignment',
-      repoLabel: 'GitHub'
-    },
-    {
-      id: 4,
-      title: 'Assignment 6 Web Application',
-      subtitle: 'Modern Full-Stack Web App',
-      image: './images/project-3.png',
-      monogram: 'A6',
-      alt: 'Assignment 6 Web Application screenshot',
-      tech: ['Full-Stack', 'Responsive UI', 'Dynamic Data', 'REST APIs'],
-      description:
-        'Modern full-stack web application built with responsive UI and dynamic data handling.',
-      highlights: [
-        'Responsive interface that adapts smoothly across mobile, tablet and desktop breakpoints',
-        'Dynamic data handling with content rendered from structured data and REST endpoints',
-        'Clean component structure with reusable UI primitives and consistent styling',
-        'Fast static deployment with a production-optimized build'
-      ],
-      challenges:
-        'Keeping the data flow predictable across views while maintaining a fast, responsive layout on every screen size.',
-      future:
-        'Adding richer filtering, improved error states and further performance optimizations.',
-      live: 'https://assignment-6-delta-eight.vercel.app/',
-      repo: 'https://github.com/hasantanvir357/assignment-6',
       repoLabel: 'GitHub'
     }
   ];

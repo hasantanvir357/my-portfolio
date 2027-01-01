@@ -9,8 +9,41 @@
     />
     <meta name="author" content="Tanvir Hasan" />
     <meta name="theme-color" content="#000000" />
+    <meta name="robots" content="index, follow" />
     <title>Tanvir Hasan | Full-Stack Developer (MERN)</title>
     <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tanvir Hasan | Full-Stack Developer (MERN)" />
+    <meta
+      property="og:description"
+      content="Portfolio of Tanvir Hasan — Full-Stack Developer specializing in modern, scalable and responsive MERN web applications."
+    />
+    <meta property="og:image" content="./images/profile.png" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tanvir Hasan | Full-Stack Developer (MERN)" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Tanvir Hasan — Full-Stack Developer specializing in modern, scalable and responsive MERN web applications."
+    />
+    <meta name="twitter:image" content="./images/profile.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Tanvir Hasan",
+        "jobTitle": "Full-Stack Developer (MERN)",
+        "email": "mailto:hasantanvir357@gmail.com",
+        "url": "https://github.com/hasantanvir357",
+        "sameAs": [
+          "https://github.com/hasantanvir357",
+          "https://www.linkedin.com/in/tanvirhasan-/"
+        ]
+      }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -206,6 +239,8 @@
       </symbol>
     </svg>
 
+    <a href="#home" class="skip-link">Skip to main content</a>
+
     <!-- Scroll progress -->
     <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
 
@@ -230,7 +265,7 @@
 
         <div class="hidden items-center gap-2.5 md:flex">
           <a
-            href="./assets/Tanvir Hasan - Resume.pdf"
+            href="https://drive.google.com/file/d/1pZ7kNYhleoKBhDyU3H5AsPr_EkmCf-Ao/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             data-resume
@@ -263,7 +298,7 @@
           <li><a class="mobile-link" href="#contact">Contact</a></li>
           <li class="pt-3">
             <a
-              href="./assets/Tanvir Hasan - Resume.pdf"
+              href="https://drive.google.com/file/d/1pZ7kNYhleoKBhDyU3H5AsPr_EkmCf-Ao/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               data-resume
@@ -346,7 +381,12 @@
             class="h-32 w-32 rounded-full border border-zinc-800 object-cover md:h-36 md:w-36"
           />
 
-          <h1 class="mt-6 font-display text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl">
+          <p class="availability reveal" role="status">
+            <span class="availability-dot" aria-hidden="true"></span>
+            Available for freelance &amp; full-time work
+          </p>
+
+          <h1 class="mt-5 font-display text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl">
             Tanvir Hasan<span class="text-zinc-500">!</span>
           </h1>
           <h2 class="mt-2 font-display text-lg font-semibold tracking-tight text-zinc-200 sm:text-xl">
@@ -357,8 +397,18 @@
             responsive, and user-centric web applications.
           </p>
 
-          <div class="mt-7">
+          <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
             <a href="#contact" class="btn btn-outline">Contact Me</a>
+            <a
+              href="https://drive.google.com/file/d/1pZ7kNYhleoKBhDyU3H5AsPr_EkmCf-Ao/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-resume
+              class="btn btn-ghost"
+            >
+              <svg class="h-4 w-4"><use href="#icon-file-text" /></svg>View Resume
+            </a>
           </div>
         </div>
       </section>
@@ -368,11 +418,63 @@
         <div class="mx-auto max-w-5xl px-4 sm:px-6">
           <header class="section-head reveal">
             <h2 class="section-title">PROJECTS</h2>
-            <p class="section-sub">EXPLORE NOW</p>
+            <p class="section-sub">SELECTED WORK</p>
           </header>
 
           <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
-            <!-- Project 01 -->
+            <!-- Project 01 — GreenBasket -->
+            <article class="project-card reveal">
+              <div class="project-media aspect-video w-full overflow-hidden bg-zinc-950">
+                <img
+                  src="./images/GreenBasket.png"
+                  alt="GreenBasket online grocery store screenshot"
+                  class="h-full w-full object-contain"
+                  loading="lazy"
+                />
+                <span class="project-index">01</span>
+              </div>
+              <div class="project-body">
+                <h3 class="font-display text-lg font-semibold text-white">GreenBasket</h3>
+                <p class="project-kind">FULL-STACK ONLINE GROCERY STORE</p>
+                <div class="mt-3 flex flex-wrap gap-1.5">
+                  <span class="tech-badge">Next.js</span><span class="tech-badge">React</span
+                  ><span class="tech-badge">TypeScript</span><span class="tech-badge">Tailwind CSS</span
+                  ><span class="tech-badge">Google OAuth</span><span class="tech-badge">JWT</span>
+                </div>
+                <p class="mt-3 line-clamp-3 text-sm leading-relaxed text-[#a1a1aa]">
+                  Branch-based online grocery store with role-based dashboards for Customer, Store Manager and Admin —
+                  covering cart management, order placement, cancellations and secure Google sign-in.
+                </p>
+                <div class="project-actions">
+                  <a
+                    href="https://greenbasket-client-three.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary btn-sm"
+                    ><svg class="h-4 w-4"><use href="#icon-external" /></svg>Live Demo</a
+                  >
+                  <a
+                    href="https://github.com/hasantanvir357/greenbasket-client"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-ghost btn-sm"
+                    ><svg class="h-4 w-4"><use href="#icon-github" /></svg>Client GitHub</a
+                  >
+                  <a
+                    href="https://github.com/hasantanvir357/greenbasket-server"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-ghost btn-sm"
+                    ><svg class="h-4 w-4"><use href="#icon-database" /></svg>Server GitHub</a
+                  >
+                  <button type="button" class="btn btn-ghost btn-sm" data-project="1">
+                    Details<svg class="h-4 w-4"><use href="#icon-external" /></svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 02 — PizzaHub -->
             <article class="project-card reveal">
               <div class="project-media aspect-video w-full overflow-hidden bg-zinc-950">
                 <img
@@ -381,7 +483,7 @@
                   class="h-full w-full object-contain"
                   loading="lazy"
                 />
-                <span class="project-index">01</span>
+                <span class="project-index">02</span>
               </div>
               <div class="project-body">
                 <h3 class="font-display text-lg font-semibold text-white">PizzaHub</h3>
@@ -418,23 +520,23 @@
                     class="btn btn-ghost btn-sm"
                     ><svg class="h-4 w-4"><use href="#icon-database" /></svg>Server GitHub</a
                   >
-                  <button type="button" class="btn btn-ghost btn-sm" data-project="1">
+                  <button type="button" class="btn btn-ghost btn-sm" data-project="2">
                     Details<svg class="h-4 w-4"><use href="#icon-external" /></svg>
                   </button>
                 </div>
               </div>
             </article>
 
-            <!-- Project 02 -->
+            <!-- Project 03 — ServeTogether -->
             <article class="project-card reveal">
               <div class="project-media aspect-video w-full overflow-hidden bg-zinc-950">
                 <img
-                  src="./images/project-1.png"
+                  src="./images/Serve Together.png"
                   alt="ServeTogether Project Screenshot"
                   class="h-full w-full object-contain"
                   loading="lazy"
                 />
-                <span class="project-index">02</span>
+                <span class="project-index">03</span>
               </div>
               <div class="project-body">
                 <h3 class="font-display text-lg font-semibold text-white">ServeTogether</h3>
@@ -470,14 +572,14 @@
                     class="btn btn-ghost btn-sm"
                     ><svg class="h-4 w-4"><use href="#icon-database" /></svg>Server GitHub</a
                   >
-                  <button type="button" class="btn btn-ghost btn-sm" data-project="2">
+                  <button type="button" class="btn btn-ghost btn-sm" data-project="3">
                     Details<svg class="h-4 w-4"><use href="#icon-external" /></svg>
                   </button>
                 </div>
               </div>
             </article>
 
-            <!-- Project 03 -->
+            <!-- Project 04 — BazarDor -->
             <article class="project-card reveal">
               <div class="project-media aspect-video w-full overflow-hidden bg-zinc-950">
                 <img
@@ -486,7 +588,7 @@
                   class="h-full w-full object-contain"
                   loading="lazy"
                 />
-                <span class="project-index">03</span>
+                <span class="project-index">04</span>
               </div>
               <div class="project-body">
                 <h3 class="font-display text-lg font-semibold text-white">BazarDor</h3>
@@ -509,49 +611,6 @@
                   >
                   <a
                     href="https://github.com/hasantanvir357/seventh-assignment"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-ghost btn-sm"
-                    ><svg class="h-4 w-4"><use href="#icon-github" /></svg>GitHub</a
-                  >
-                  <button type="button" class="btn btn-ghost btn-sm" data-project="3">
-                    Details<svg class="h-4 w-4"><use href="#icon-external" /></svg>
-                  </button>
-                </div>
-              </div>
-            </article>
-
-            <!-- Project 04 -->
-            <article class="project-card reveal">
-              <div class="project-media aspect-video w-full overflow-hidden bg-zinc-950">
-                <img
-                  src="./images/project-3.png"
-                  alt="Assignment 6 Web Application screenshot"
-                  class="h-full w-full object-contain"
-                  loading="lazy"
-                />
-                <span class="project-index">04</span>
-              </div>
-              <div class="project-body">
-                <h3 class="font-display text-lg font-semibold text-white">Assignment 6 Web Application</h3>
-                <p class="project-kind">Modern Full-Stack Web App</p>
-                <div class="mt-3 flex flex-wrap gap-1.5">
-                  <span class="tech-badge">Full-Stack</span><span class="tech-badge">Responsive UI</span
-                  ><span class="tech-badge">Dynamic Data</span><span class="tech-badge">REST APIs</span>
-                </div>
-                <p class="mt-3 line-clamp-3 text-sm leading-relaxed text-[#a1a1aa]">
-                  Modern full-stack web application built with responsive UI and dynamic data handling.
-                </p>
-                <div class="project-actions">
-                  <a
-                    href="https://assignment-6-delta-eight.vercel.app/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-primary btn-sm"
-                    ><svg class="h-4 w-4"><use href="#icon-external" /></svg>Live Demo</a
-                  >
-                  <a
-                    href="https://github.com/hasantanvir357/assignment-6"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="btn btn-ghost btn-sm"
@@ -621,7 +680,7 @@
         <div class="relative mx-auto max-w-5xl px-4 sm:px-6">
           <header class="section-head reveal">
             <h2 class="section-title">ABOUT ME</h2>
-            <p class="section-sub">EXPLORE NOW</p>
+            <p class="section-sub">WHO I AM</p>
           </header>
 
           <div class="mx-auto max-w-3xl space-y-4 text-center sm:space-y-5">
@@ -678,7 +737,7 @@
         <div class="mx-auto max-w-5xl px-4 sm:px-6">
           <header class="section-head reveal">
             <h2 class="section-title">SKILLS &amp; MILESTONES</h2>
-            <p class="section-sub">EXPLORE NOW</p>
+            <p class="section-sub">TECH ARSENAL</p>
           </header>
 
           <div class="mt-4 flex flex-wrap items-center justify-center gap-8 sm:gap-12">
@@ -696,12 +755,43 @@
             </div>
           </div>
 
-          <div class="mt-8 flex flex-wrap justify-center gap-2.5">
-            <span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">JavaScript (ES6+)</span
-            ><span class="pill">TypeScript</span><span class="pill">React</span><span class="pill">Next.js</span
-            ><span class="pill">Tailwind CSS</span><span class="pill">Node.js</span><span class="pill">Express.js</span
-            ><span class="pill">MongoDB</span><span class="pill">BetterAuth</span><span class="pill">JWT</span
-            ><span class="pill">Git &amp; GitHub</span>
+          <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <article class="card card-hover reveal">
+              <div class="flex items-center gap-2.5">
+                <span class="card-icon mb-0"><svg class="h-5 w-5"><use href="#icon-sparkle" /></svg></span>
+                <h3 class="font-display text-base font-semibold text-white">Frontend</h3>
+              </div>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="pill">HTML5</span><span class="pill">CSS3</span
+                ><span class="pill">JavaScript (ES6+)</span><span class="pill">TypeScript</span
+                ><span class="pill">React</span><span class="pill">Next.js</span
+                ><span class="pill">Tailwind CSS</span>
+              </div>
+            </article>
+
+            <article class="card card-hover reveal">
+              <div class="flex items-center gap-2.5">
+                <span class="card-icon mb-0"><svg class="h-5 w-5"><use href="#icon-database" /></svg></span>
+                <h3 class="font-display text-base font-semibold text-white">Backend &amp; Data</h3>
+              </div>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="pill">Node.js</span><span class="pill">Express.js</span
+                ><span class="pill">MongoDB</span><span class="pill">REST APIs</span
+                ><span class="pill">JWT</span><span class="pill">BetterAuth</span>
+              </div>
+            </article>
+
+            <article class="card card-hover reveal">
+              <div class="flex items-center gap-2.5">
+                <span class="card-icon mb-0"><svg class="h-5 w-5"><use href="#icon-check" /></svg></span>
+                <h3 class="font-display text-base font-semibold text-white">Tools &amp; Workflow</h3>
+              </div>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="pill">Git &amp; GitHub</span><span class="pill">Vercel</span
+                ><span class="pill">Netlify</span><span class="pill">Figma</span
+                ><span class="pill">VS Code</span>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -711,7 +801,7 @@
         <div class="mx-auto max-w-5xl px-4 sm:px-6">
           <header class="section-head reveal">
             <h2 class="section-title">GET IN TOUCH</h2>
-            <p class="section-sub">EXPLORE NOW</p>
+            <p class="section-sub">LET&rsquo;S BUILD TOGETHER</p>
             <p class="section-note">Have a project in mind or just want to say hi? My inbox is always open.</p>
           </header>
 
