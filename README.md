@@ -7,7 +7,7 @@ A modern, highly responsive, and performance-optimized single-page personal port
 ## 🌟 Live Demo & Preview
 
 * **Live Portfolio URL:** [https://my-portfolio-jade-beta-35.vercel.app/](https://my-portfolio-jade-beta-35.vercel.app/)
-* **Developer Resume:** Hosted on Google Drive and opened from the header, hero, and footer **View Resume** buttons.
+* **Developer Resume:** Hosted on Google Drive and opened from the header, mobile menu, and footer **View Resume** buttons.
 
 ---
 
@@ -26,7 +26,7 @@ A modern, highly responsive, and performance-optimized single-page personal port
 ### 1. 🎯 Hero & Introduction Section
 * Interactive navigation bar with smooth-scrolling capabilities and mobile viewport responsiveness.
 * Professional profile presentation with a glowing backdrop ring effect.
-* Direct action buttons for **Resume Download** and **Work Exploration**.
+* Direct action buttons for **Work Exploration** and **Contact**.
 * Social media quick-links (GitHub, LinkedIn, Email) with refined UI hover states.
 
 ### 2. 👤 About Me & Core Journey
